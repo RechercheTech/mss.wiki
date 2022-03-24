@@ -1,14 +1,14 @@
 An approach that prevents the need for installing Linux on a Windows host based VM merely to serve the installer via NFS. Thus, flattening the getting started "curve".
  
 ### On Windows :
-Download latest NFS server release from https://github.com/winnfsd/winnfsd/releases/
+Download latest [NFS server release for Windows](https://github.com/winnfsd/winnfsd/releases/).
 
 Use [wget](https://eternallybored.org/misc/wget/) and download `mss.tar`, `mssinstaller.bsx` and `kolibri.tar` to a folder `C:\MSSInstaller`
 ```
 WinNFSd.exe C:\MSSInstaller /installer
 ```
 ### On Linux :
-Create and boot from Li-f-e Live USB: https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/
+Create and boot from [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/)
 
 ```
 mkdir /installer
