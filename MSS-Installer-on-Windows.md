@@ -3,7 +3,7 @@ An approach that prevents the need for installing Linux on a Windows host based 
 ### On Windows :
 Download latest NFS server release from https://github.com/winnfsd/winnfsd/releases/
 
-Download `mss.tar`, `mssinstaller.bsx` and `kolibri.tar` to a folder `C:\MSSInstaller`
+Use [wget](https://eternallybored.org/misc/wget/) and download `mss.tar`, `mssinstaller.bsx` and `kolibri.tar` to a folder `C:\MSSInstaller`
 ```
 WinNFSd.exe C:\MSSInstaller /installer
 ```
