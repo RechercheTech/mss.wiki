@@ -1,7 +1,7 @@
 Process to install the My sCool Server system from a Windows 10 system hosting and serving the installer via NFS. 
 
 ### Devices / Hardware needed:
-1. A Windows 10 system with minimum 50 GB storage. (This process has not yet been tried on Windows 11).
+1. A Windows 10 system with minimum 52 GB storage free. (This process has not yet been tried on Windows 11).
 
 2. A target system to be installed as the MSS with minimum specs as follows:
    * Celeron Dual core processor
