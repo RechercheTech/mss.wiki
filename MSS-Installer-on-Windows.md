@@ -1,7 +1,7 @@
 Process to install the My sCool Server system from a Windows 10 system hosting and serving the installer via NFS. 
 
 ### Devices / Hardware needed:
-1. A Windows 10 system with minimum 52 GB storage free. (This process has not yet been tried on Windows 11).
+1. A Windows 10 system with minimum 55 GB storage free. (This process has not yet been tried on Windows 11).
 
 2. A target system to be installed as the MSS with minimum specs as follows:
    * Celeron Dual core processor
@@ -14,11 +14,11 @@ Process to install the My sCool Server system from a Windows 10 system hosting a
 4. A minimum 8 GB USB pen drive. Note: It will be formatted and all data will be lost.
  
 ### On Windows :
-1. Create a folder, for example `C:\MSSInstaller` on a drive which has minimum 52 GB space free. Note that the folder name should not have any spaces or special characters. Note: All the downloads in the following steps should be stored in this created folder.
+1. Create a folder, for example `C:\MSSInstaller` on a drive which has minimum 55 GB space free. Note that the folder name should not have any spaces or special characters. Note: All the downloads in the following steps should be stored in this created folder.
 
 2. Start download of all the files (approx 51.4 GB) present in the MSS folder accessible at this [link](https://1drv.ms/u/s!AkGIrkSxyJcov2sT2_naBJamlG7N?e=FBrtc7). Note: As per OneDrive requirement, you may have to sign-in to your Microsoft account to access the files. 
 
-3. Use the ISO file available at the above download link or download latest [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/) ISO file (check release date to determine the latest) and move to the next step.
+3. Use the ISO file available at the above download link or download latest [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/) ISO file (approx 3.6 GB) and move to the next step.
 
 4. Use `Rufus` available at the above download link or [download latest](https://github.com/pbatard/rufus/releases/tag/v3.20). It is used to create Live USB pen drive from the ISO. Note: Choose `Target system` as `UEFI`. 
 
