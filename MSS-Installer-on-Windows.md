@@ -26,8 +26,9 @@ Process to install the My sCool Server system from a Windows 10 system hosting a
 
 6. Use `WinNFSd` available at the above download link or download latest [NFS server release for Windows](https://github.com/winnfsd/winnfsd/releases/).
 
-7. NFS export the installer files stored in the folder created in step 1, for e.g. `C:\MSSInstaller`.
+7. NFS export the installer files stored in the folder created in step 1, for e.g. `C:\MSSInstaller` by typing the following commands in a Command Prompt window -
 ```
+cd C:\MSSInstaller
 WinNFSd.exe C:\MSSInstaller /installer
 ```
 ### On Target System (Linux) :
