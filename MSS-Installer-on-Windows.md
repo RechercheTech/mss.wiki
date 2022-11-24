@@ -18,9 +18,9 @@ Process to install the My sCool Server system from a Windows 10 system hosting a
 
 2. Start download of the installer and all other files (approx 51.4 GB) present in the MSS folder accessible at this [OneDrive link](https://1drv.ms/u/s!AkGIrkSxyJcov2sT2_naBJamlG7N?e=aLhJ6V). Note: As per OneDrive requirement, you may have to sign-in to your OneDrive/Microsoft account to access the files. 
 
-3. Download latest [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/) ISO file. (check release date to determine the latest).
+3. Use the ISO file available at the above OneDrive link or download latest [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/) ISO file (check release date to determine the latest) and move to the next step.
 
-4. Download [Rufus](https://github.com/pbatard/rufus/releases/tag/v3.20) to create Live USB pen drive from the ISO downloaded. Note: Choose `Target system` as `UEFI`. 
+4. Use [Rufus](https://github.com/pbatard/rufus/releases/tag/v3.20) available at the above OneDrive link or download latest. It is used to create Live USB pen drive from the ISO. You may follow these [instructions](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html?m=1) if you are not familiar with the Live USB creation process with Rufus. Note: Choose `Target system` as `UEFI`. 
 
 5. Plug the pen drive into the Windows system's USB 3.0 port (preferred, blue coloured) and using Rufus [create the Live pen drive](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html?m=1).
 
