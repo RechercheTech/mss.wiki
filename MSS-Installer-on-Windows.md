@@ -39,7 +39,7 @@ mount -t nfs -o vers=3 -o async -o noatime <windows ip>:/installer /installer
 cd /installer
 ./mssinstaller.bsx help
 
-# TODO - There are 3 commands to install. Need to once check if all of them methods work and which one is the fastest given all other hardware remaining same.
+# TODO - There are 3 commands to install. Need to once check if all of them methods work and which one is the fastest given all hardware remaining same.
  
 # Export /installer and check if it can be mounted
 ./mssinstaller.bsx -s ip:localhost -a trial 
