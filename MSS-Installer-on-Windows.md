@@ -1,14 +1,37 @@
-An approach that prevents the need for installing Linux on a Windows host based VM merely to serve the installer via NFS. Thus, flattening the getting started "curve".
+Process to install the My sCool Server system from a Windows 10 system hosting and serving the installer via NFS. 
+
+### Devices / Hardware needed:
+1. A Windows 10 system with minimum 50 GB storage. (This process has not yet been tried on Windows 11).
+
+2. A target system to be installed as the MSS with minimum specs as follows:
+   * Celeron Dual core processor
+   * UEFI boot support
+   * 4 GB RAM
+   * 512 GB HDD / (1 TB preferred). Note: Disk will be formatted and all data will be lost.
+
+3. A Cat 5e/Cat 6 patch cord or a gigabit network switch and 2 patch cords to network both the systems.
+
+4. A minimum 8 GB USB pen drive. Note: It will be formatted and all data will be lost.
  
 ### On Windows :
-Download latest [NFS server release for Windows](https://github.com/winnfsd/winnfsd/releases/).
+1. Create a folder, for example `C:\MSSInstaller` on a drive which has minimum 52 GB space free. Note that the folder name should not have any spaces or special characters. Note: All the downloads in the following steps should be stored in this created folder.
 
-Use [wget](https://eternallybored.org/misc/wget/) and download `mss.tar`, `mssinstaller.bsx` and `kolibri.tar` to a folder `C:\MSSInstaller`
+2. Start download of the installer and all other files (approx 51.4 GB)  present in the MSS folder accessible at this [OneDrive link](). Note: As per OneDrive requirement, you may have to sign-in to your OneDrive/Microsoft account to access the file. 
+
+2. Download latest [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/) ISO file. (check release date to determine the latest).
+
+3. Download [Rufus](https://github.com/pbatard/rufus/releases/tag/v3.20) to create Live USB pen drive from the ISO downloaded. Note: Choose Target system as UEFI. 
+
+4. Attach the pen drive to the Windows system and using Rufus [create the Live pen drive](https://www.linuxuprising.com/2019/08/rufus-creating-persistent-storage-live.html?m=1).
+
+4. Download latest [NFS server release for Windows](https://github.com/winnfsd/winnfsd/releases/).
+
+5. NFS export the installer files stored in the folder created in step 1, for e.g. `C:\MSSInstaller`.
 ```
 WinNFSd.exe C:\MSSInstaller /installer
 ```
 ### On Target System (Linux) :
-Create and boot from [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/)
+Boot the target system from the created live USB pen drive. Note: Boot in UEFI mode else the installation shall fail.
 
 ```
 mkdir /installer
