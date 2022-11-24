@@ -16,7 +16,7 @@ Process to install the My sCool Server system from a Windows 10 system hosting a
 ### On Windows :
 1. Create a folder, for example `C:\MSSInstaller` on a drive which has minimum 52 GB space free. Note that the folder name should not have any spaces or special characters. Note: All the downloads in the following steps should be stored in this created folder.
 
-2. Start download of the installer and all other files (approx 51.4 GB) present in the MSS folder accessible at this [OneDrive link](https://1drv.ms/u/s!AkGIrkSxyJcov2sT2_naBJamlG7N?e=aLhJ6V). Note: As per OneDrive requirement, you may have to sign-in to your OneDrive/Microsoft account to access the files. 
+2. Start download of the installer and all other files (approx 51.4 GB) present in the MSS folder accessible at this [OneDrive link](https://1drv.ms/u/s!AkGIrkSxyJcov2sT2_naBJamlG7N?e=FBrtc7). Note: As per OneDrive requirement, you may have to sign-in to your OneDrive/Microsoft account to access the files. 
 
 3. Use the ISO file available at the above OneDrive link or download latest [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/) ISO file (check release date to determine the latest) and move to the next step.
 
