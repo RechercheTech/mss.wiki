@@ -7,7 +7,7 @@ Use [wget](https://eternallybored.org/misc/wget/) and download `mss.tar`, `mssin
 ```
 WinNFSd.exe C:\MSSInstaller /installer
 ```
-### On Linux :
+### On Target System (Linux) :
 Create and boot from [Li-f-e Live USB](https://sourceforge.net/projects/cyberorg-home/files/Li-f-e/)
 
 ```
@@ -20,7 +20,7 @@ cd /installer
 ./mssinstaller.bsx -s ip:localhost -a trial 
 
 # TODO - add -s winnfs:<ipaddress> to installer to trigger mounting with "-o vers=3 -o async -o noatime"
-./mssinstaller.bsx -s winnfs:<windowsip> -a trial
+./mssinstaller.bsx -s winip:<windowsip> -a trial
 
 # TODO - add option -s dir:<directory> to installer wherein it looks for installer files in /installer on the local/target system itself
 ./mssinstaller.bsx -s dir:/installer -a trial
