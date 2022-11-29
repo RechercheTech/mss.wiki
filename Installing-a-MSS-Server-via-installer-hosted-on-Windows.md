@@ -39,15 +39,16 @@ mkdir /installer
 mount -t nfs -o vers=3 -o async -o noatime <windows ip>:/installer /installer
 cd /installer
 
-# TODO - There are 3 commands to install. Need to once check if all of them methods work and which one is the fastest given all hardware remaining same.
+# TODO - There are 3 commands to install and all should work. Just need to once check if all of the methods 
+# work and which one is the fastest given all hardware remaining same.
  
-# Export /installer and check if it can be mounted
+# Method 1: Export /installer and check if it can be mounted
 ./mssinstaller.bsx -s ip:localhost -a trial 
 
-# Add -s winip:<ipaddress> to installer to trigger mounting with "-o vers=3 -o async -o noatime"
+# Method 2: Add -s winip:<ipaddress> to installer to trigger mounting with "-o vers=3 -o async -o noatime"
 ./mssinstaller.bsx -s winip:<windowsip> -a trial
 
-# Add option -s dir:<directory> to installer wherein it looks for installer files in /installer on the local/target system itself
+# Method 3: Add option -s dir:<directory> to installer wherein it looks for installer files in /installer on the local/target system itself
 ./mssinstaller.bsx -s dir:/installer -a trial
 
 # To see all available options for the installer
