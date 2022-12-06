@@ -1,0 +1,18 @@
+The Ubuntu Linux system on which these steps are executed should have at least 51 GB free in the root `/` partition and should have `sudo` access on the system. Those who are adept in bash script may adapt this for any other download destination directory -
+
+Copy/paste the below contents into a file `download_mss_installer.sh`, make it executable `chmod +x download_mss_installer.sh` and execute it `sudo ./download_mss_installer.sh` at the bash prompt.
+ 
+```
+#!/bin/bash
+
+apt install -yqq zsync
+echo "Downloading MSS installer"
+mkdir -p /installer && cd /installer
+time ( zsync http://support.myscoolserver.com:3080/mss/content2/mss.tar.zsync && \
+chmod a+r mss.tar && rm mss.tar.zs-old && \
+rsync -avP rsync://support.myscoolserver.com:8730/mssinstaller/checksum_msstar /installer/checksum_msstar && \
+rsync -avP rsync://support.myscoolserver.com:8730/mssinstaller/mssinstaller.bsx /installer/mssinstaller.bsx && \
+chmod a+rx /installer/mssinstaller.bsx && \
+echo "`date`: mss.tar installer downloaded successfully") || \
+( echo "`date`: installer image download process failed. Contact MSS Support - https://myscoolserver.com/support ." )
+```
