@@ -16,3 +16,5 @@ chmod a+rx /installer/mssinstaller.bsx && \
 echo "`date`: mss.tar installer downloaded successfully") || \
 ( echo "`date`: installer image download process failed. Contact MSS Support - https://myscoolserver.com/support ." )
 ```
+
+Note: Before attempting these steps, do [notify our support team](https://myscoolserver.com/support) so that they shall ensure that the server hosting the installer is available. This is a lesser used method, hence it is made available only on demand.
