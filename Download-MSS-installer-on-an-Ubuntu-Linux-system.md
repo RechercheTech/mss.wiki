@@ -18,3 +18,5 @@ echo "`date`: mss.tar installer downloaded successfully") || \
 ```
 
 Note: Before attempting these steps, do [notify our support team](https://myscoolserver.com/support) so that they shall ensure that the server hosting the installer is available. This is a lesser used method, hence it is made available only on demand.
+
+Once the above download has completed, do contact the MSS support team to help setup the installation server completely and guide you with a MSS installation. They shall need remote access over SSH to your system to complete the process. Once ready, you may book a spot [herein](https://booking.myscoolserver.com/#/customer/sales).
