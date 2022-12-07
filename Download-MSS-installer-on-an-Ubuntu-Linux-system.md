@@ -1,4 +1,4 @@
-The Ubuntu Linux system on which these steps are executed should have at least 51 GB free in the root `/` partition and should have `sudo` access on the system. Those who are adept in bash script may adapt this for any other download destination directory -
+The Ubuntu Linux system on which these steps are executed should have at least 51 GB free in the root `/` partition and the user executing these steps should have `sudo` access on the system. Those who are adept in bash script may adapt this for any other download destination directory -
 
 Copy/paste the below contents into a file `download_mss_installer.sh`, make it executable `chmod +x download_mss_installer.sh` and execute it `sudo ./download_mss_installer.sh` at the bash prompt.
  
