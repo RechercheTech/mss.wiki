@@ -60,4 +60,4 @@ cd /installer
 ### Support :
 For any help needed with the above, do feel free to book a no-obligation session [herein](https://booking.myscoolserver.com/#/customer/sales).
 
-Note: For those comfortable with Linux, [get in touch](https://booking.myscoolserver.com/#/customer/sales) for a more easy method to download and install till we publish the documentation for the same.
+Note: For those comfortable with Linux, head to [this link](https://github.com/RechercheTech/mss/wiki/Download-MSS-installer-on-an-Ubuntu-Linux-system).
