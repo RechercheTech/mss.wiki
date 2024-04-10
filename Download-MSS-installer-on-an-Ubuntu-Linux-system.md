@@ -9,7 +9,7 @@ apt install -yqq zsync
 echo "Downloading MSS installer"
 mkdir -p /installer && cd /installer
 time ( zsync http://support.myscoolserver.com:3080/mss/content2/mss.tar.zsync && \
-chmod a+r mss.tar && rm mss.tar.zs-old && \
+chmod a+r mss.tar && \
 rsync -avP rsync://support.myscoolserver.com:8730/mssinstaller/checksum_msstar /installer/checksum_msstar && \
 rsync -avP rsync://support.myscoolserver.com:8730/mssinstaller/mssinstaller.bsx /installer/mssinstaller.bsx && \
 chmod a+rx /installer/mssinstaller.bsx && \
